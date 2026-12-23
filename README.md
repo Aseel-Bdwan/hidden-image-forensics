@@ -2,7 +2,7 @@
 
 ### Using Steghide and Stegseek
 
-![Digital Forensics Banner](00_Project_Overview/steganography-banner.png)
+![Digital Forensics Banner](00_Project_Overview/steganography-banner.jpeg)
 
 **Digital Forensics | Cybersecurity Project**
 
