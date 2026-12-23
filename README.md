@@ -8,7 +8,7 @@
 
 ---
 
-- 📌 Project Overview
+## 📌 Project Overview
 
 This project focuses on investigating hidden data inside digital images using steganography analysis tools.
 
@@ -16,7 +16,7 @@ The investigation uses Steghide and Stegseek to examine suspicious JPEG images, 
 
 The project follows a digital forensic investigation approach, including evidence documentation, integrity verification, and chain of custody procedures.
 
-- 📖 Case Scenario
+## 📖 Case Scenario
 
 A company suspects that an employee may have leaked confidential information by hiding a file inside an ordinary image.
 
@@ -26,7 +26,7 @@ A suspicious JPEG image was received as part of the investigation. The forensic 
 
 Does the suspicious image contain a hidden file, and can the concealed data be extracted and examined while maintaining evidence integrity?
 
-- 🔍 Investigation Question
+## 🔍 Investigation Question
   
 - Understand image steganography and its role in digital forensics.
 - Use Steghide to examine and extract hidden data.
@@ -35,9 +35,9 @@ Does the suspicious image contain a hidden file, and can the concealed data be e
 - Document evidence handling using a Chain of Custody record.
 - Analyze the extracted file and document the investigation findings.
 
-- 🎯 Project Objectives
+## 🎯 Project Objectives
 
-- 🛠️ Tools Used
+## 🛠️ Tools Used
 
 | Tool | Purpose |
 |---|---|
@@ -46,9 +46,9 @@ Does the suspicious image contain a hidden file, and can the concealed data be e
 | SHA-256 | Verifying evidence integrity |
 | Kali Linux | Investigation environment |
 
-- 🧰 Tools & Downloads
+## 🧰 Tools & Downloads
   
-- ⚙️ Investigation Methodology
+## ⚙️ Investigation Methodology
 
 1. Prepare the forensic investigation environment.
 2. Create and prepare the test files.
@@ -61,7 +61,7 @@ Does the suspicious image contain a hidden file, and can the concealed data be e
 9. Analyze the extracted file.
 10. Document the findings and conclusions.
 
-- 📁 Project Structure
+## 📁 Project Structure
 
 | Folder | Description |
 |---|---|
@@ -75,16 +75,15 @@ Does the suspicious image contain a hidden file, and can the concealed data be e
 | [07 - Student Challenge](07_Student_Challenge/) | Practical challenge for students |
 | [08 - Final Report](08_Final_Report/) | Final forensic investigation report |
 
-- 📊 Investigation Results
+## 📊 Investigation Results
 
 The investigation findings, extracted data, hash verification results, and final conclusions will be documented here after completing the practical investigation.
 
-- 👥 Project Team
-
+## 👥 Project Team
 - Aseel Bdwan
 - Besan Bader
 
-- 📚 References
+## 📚 References
 
 
 
