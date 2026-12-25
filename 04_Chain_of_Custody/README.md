@@ -29,6 +29,6 @@ All activities were performed as part of a controlled forensic simulation.
 
 **Note:** "Project Team" refers to the student team. Practical evidence handling was performed by Aseel.
 
-**Note:** All activities were performed on 25 December 2026. Exact times of each activity were not recorded during this simulation.
+**Note:** All activities were performed on 25 December 2026, approximately between 6:30 PM and 10:00 PM (Jordan Time, UTC+3). Exact timestamps for individual activities were not recorded during this simulation.
 
 **Note:** This record represents a controlled forensic simulation and does not describe an actual evidence transfer from a real company or suspect's device.
