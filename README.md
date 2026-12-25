@@ -98,9 +98,13 @@ The investigation findings, extracted data, hash verification results, and final
 
 ## 📚 References
 
+1. Steghide. (n.d.). *Steghide: A steganography program*. https://steghide.sourceforge.net/
 
+2. Rick de Jager. (n.d.). *Stegseek: Fast steghide cracker* [GitHub repository]. GitHub. https://github.com/RickdeJager/StegSeek
 
-Official documentation and tool references will be added here.
+3. Kali Linux. (n.d.). *Kali Linux documentation*. https://www.kali.org/docs/
+
+4. National Institute of Standards and Technology. (2015). *Secure Hash Standard (SHS)* (FIPS PUB 180-4). https://csrc.nist.gov/pubs/fips/180-4/upd1/final
 
 ---
 
