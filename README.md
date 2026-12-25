@@ -79,12 +79,12 @@ Analyze the extracted file and document the investigation findings and conclusio
 | [00 - Project Overview](00_Project_Overview/) | General project information and case details |
 | [01 - Presentation](01_Presentation/) | Project presentation |
 | [02 - Investigation Steps](02_Investigation_Steps/) | Practical investigation procedures |
-| [03 - Evidence Log](03_Evidence_Log/) | Evidence documentation |
-| [04 - Chain of Custody](04_Chain_of_Custody/) | Evidence handling records |
-| [05 - Hash Records](05_Hash_Records/) | SHA-256 hash verification |
-| [06 - Evidence Files](06_Evidence_Files/) | Investigation evidence files |
+| [03 - Evidence Log](03_Evidence_Log/) | Evidence identification & documentation |
+| [04 - Chain of Custody](04_Chain_of_Custody/) | Evidence handling & transfer records |
+| [05 - Hash Records](05_Hash_Records/) | SHA-256 hash values & verification record |
+| [06 - Evidence Files](06_Evidence_Files/) | Original, working, & extracted evidence files |
 | [07 - Student Challenge](07_Student_Challenge/) | Practical challenge for students |
-| [08 - Final Report](08_Final_Report/) | Final forensic investigation report |
+| [08 - Final Report](08_Final_Report/) | Final forensic investigation report, including findings & conclusions |
 
 ## 📊 Investigation Results
 
