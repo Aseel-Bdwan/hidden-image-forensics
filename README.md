@@ -10,15 +10,11 @@
 
 ## 📌 Project Overview
 
-This project focuses on investigating hidden data inside digital images using steganography analysis tools.
-
-The investigation uses Steghide and Stegseek to examine suspicious JPEG images, identify hidden information, attempt password recovery, and extract concealed files.
-
-The project follows a digital forensic investigation approach, including evidence documentation, integrity verification, and chain of custody procedures.
+This project explores how confidential data can be hidden inside JPEG images using Steganography, and how digital forensic tools can detect, extract, and verify it. The practical work uses Kali Linux, Steghide, Stegseek, and SHA-256 hashing.
 
 ## 📖 Case Scenario
 
-The project is based on a fictional digital forensic investigation involving suspected data leakage through JPEG images.
+A technology company discovers that its competitor has obtained confidential information about its upcoming deals. An internal investigation identifies suspicious JPEG images associated with an employee, which are transferred to the Digital Forensics Team for examination.
 
 [Read the Full Case Scenario](00_Project_Overview/Case_Scenario.md)
 
