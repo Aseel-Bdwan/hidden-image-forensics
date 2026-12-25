@@ -18,22 +18,20 @@ A technology company discovers that its competitor has obtained confidential inf
 
 [Read the Full Case Scenario](00_Project_Overview/Case_Scenario.md)
 
-## Investigation Question
+## 🔍 Investigation Question
 
 Does the suspicious image contain a hidden file, and can the concealed data be extracted and examined while maintaining evidence integrity?
 
-## 🔍 Investigation Question
-  
+## 🎯 Project Objectives
+
 - Understand image steganography and its role in digital forensics.
-- Use Steghide to examine and extract hidden data.
-- Use Stegseek to identify Steghide embedded data and attempt password recovery.
-- Calculate and verify SHA-256 hashes.
+- Use Steghide to examine images and extract hidden data.
+- Use Stegseek to detect Steghide-embedded data and attempt password recovery.
+- Use SHA-256 hashes to verify file integrity.
 - Document evidence handling using a Chain of Custody record.
 - Analyze the extracted file and document the investigation findings.
 
-## 🎯 Project Objectives
-
-## 🛠️ Tools Used
+## 🛠️ Tools & Technologies Used
 
 | Tool | Purpose |
 |---|---|
@@ -43,19 +41,36 @@ Does the suspicious image contain a hidden file, and can the concealed data be e
 | Kali Linux | Investigation environment |
 
 ## 🧰 Tools & Downloads
+
+The following tools are provided to help students complete the Student Challenge.
+
+| Tool | Purpose | Download |
+|---|---|---|
+| Steghide | Extracting hidden data from JPEG images | [Download Steghide](https://steghide.sourceforge.net/) |
+| Stegseek | Detecting hidden data and attempting password recovery | [Download Stegseek](https://github.com/RickdeJager/stegseek) |
   
 ## ⚙️ Investigation Methodology
 
-1. Prepare the forensic investigation environment.
-2. Create and prepare the test files.
-3. Embed a file inside a JPEG image.
-4. Preserve and document the suspicious image.
-5. Calculate SHA-256 hashes.
-6. Examine the image using Stegseek.
-7. Attempt password recovery.
-8. Extract the hidden file using Steghide.
-9. Analyze the extracted file.
-10. Document the findings and conclusions.
+### Phase 1: Simulation Setup
+
+1. Prepare the Kali Linux environment and install the required tools.
+2. Prepare an original JPEG image and a sample TXT file containing fictional confidential information.
+3. Calculate the SHA-256 hash of the original text file before hiding it.
+4. Use Steghide to embed the text file inside the JPEG image.
+5. Prepare the resulting image as a simulated suspicious digital evidence file.
+
+### Phase 2: Forensic Examination
+
+6. Document the suspicious image as received evidence and start the Chain of Custody record.
+7. Calculate the SHA-256 hash of the evidence image.
+8. Create a working copy and verify that its hash matches that of the evidence image.
+9. Use Stegseek with the `--seed` option to examine the image for hidden data.
+10. Attempt extraction with Steghide using an incorrect password, then use Stegseek with a sample password list to recover the password.
+11. Use Steghide to extract the hidden file with the recovered password, then calculate its SHA-256 hash and compare it with the original text file's hash.
+
+### Investigation Results
+
+Analyze the extracted file and document the investigation findings and conclusions.
 
 ## 📁 Project Structure
 
