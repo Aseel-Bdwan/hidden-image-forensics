@@ -1,4 +1,0 @@
-efd54cf3d0caf4e9ab59e19876d6989b2cfbbd6b4f1778b1181520a323bebca7  /home/kali/Hidden-Image-Forensics/original/confidential.txt
-f14895a31b40e3b693b39b96c3722f09fd9761eed0ec38bff554ebe6c47df2b3  /home/kali/Hidden-Image-Forensics/evidence/suspicious.jpg
-f14895a31b40e3b693b39b96c3722f09fd9761eed0ec38bff554ebe6c47df2b3  /home/kali/Hidden-Image-Forensics/working/suspicious_working.jpg
-efd54cf3d0caf4e9ab59e19876d6989b2cfbbd6b4f1778b1181520a323bebca7  /home/kali/Hidden-Image-Forensics/extracted/confidential.txt
