@@ -1,2 +1,5 @@
-# Project Overview
-This folder contains the general information about the project, including the project idea, case scenario, investigation question, and project scope.
+## Case Scenario
+
+The project is based on a fictional digital forensic investigation involving suspected data leakage through JPEG images.
+
+[Read the Full Case Scenario](00_Project_Overview/Case_Scenario.md)
