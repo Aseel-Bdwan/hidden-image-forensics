@@ -18,9 +18,9 @@ The project follows a digital forensic investigation approach, including evidenc
 
 ## 📖 Case Scenario
 
-A company suspects that an employee may have leaked confidential information by hiding a file inside an ordinary image.
+The project is based on a fictional digital forensic investigation involving suspected data leakage through JPEG images.
 
-A suspicious JPEG image was received as part of the investigation. The forensic investigators must examine the image to determine whether it contains hidden data and, if possible, extract and analyze the concealed file.
+[Read the Full Case Scenario](00_Project_Overview/Case_Scenario.md)
 
 ## Investigation Question
 
