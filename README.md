@@ -21,6 +21,7 @@ A technology company discovers that its competitor has obtained confidential inf
 ## 🔍 Investigation Question
 
 Does the suspicious image contain a hidden file, and can the concealed data be extracted and examined while maintaining evidence integrity?
+[View Practical Investigation Steps](02_Investigation_Steps/README.md)
 
 ## 🎯 Project Objectives
 
