@@ -1,22 +1,37 @@
-SHA-256 Hash Records
-=====================
+# Hash Records
 
-E-01: Original JPEG Image
-File: landscape.jpg
-SHA-256: 2019d05329999fe9be21d7850deeb77d3f2e0a22e86ba8ec3cdb320b3185130d
+## Overview
 
-Original Confidential Text
-File: confidential.txt
-SHA-256: efd54cf3d0caf4e9ab59e19876d6989b2cfbbd6b4f1778b1181520a323bebca7
+This section contains the SHA-256 hash values calculated during the practical investigation. These values are used to verify the integrity of the evidence files, working copy, and extracted data.
 
-E-02: Suspicious Evidence Image
-File: suspicious.jpg
-SHA-256: f14895a31b40e3b693b39b96c3722f09fd9761eed0ec38bff554ebe6c47df2b3
+## SHA-256 Hash Values
 
-E-03: Working Copy
-File: suspicious_working.jpg
-SHA-256: f14895a31b40e3b693b39b96c3722f09fd9761eed0ec38bff554ebe6c47df2b3
+| File Description | File Name | SHA-256 Hash |
+|---|---|---|
+| Original JPEG Image | `landscape.jpg` | `2019d05329999fe9be21d7850deeb77d3f2e0a22e86ba8ec3cdb320b3185130d` |
+| Original Confidential Text | `confidential.txt` | `efd54cf3d0caf4e9ab59e19876d6989b2cfbbd6b4f1778b1181520a323bebca7` |
+| Suspicious Evidence Image | `suspicious.jpg` | `f14895a31b40e3b693b39b96c3722f09fd9761eed0ec38bff554ebe6c47df2b3` |
+| Working Copy | `suspicious_working.jpg` | `f14895a31b40e3b693b39b96c3722f09fd9761eed0ec38bff554ebe6c47df2b3` |
+| Extracted Text File | `steghide_extracted.txt` | `efd54cf3d0caf4e9ab59e19876d6989b2cfbbd6b4f1778b1181520a323bebca7` |
 
-E-04: Extracted Text File
-File: steghide_extracted.txt
-SHA-256: efd54cf3d0caf4e9ab59e19876d6989b2cfbbd6b4f1778b1181520a323bebca7
+## Hash Verification Results
+
+### 1. Evidence and Working Copy
+
+The SHA-256 hash of the suspicious evidence image matches the hash of its working copy.
+
+**Result:** The two files have identical hash values.
+
+### 2. Original and Extracted Text Files
+
+The SHA-256 hash of the extracted text file matches the hash of the original confidential text file.
+
+**Result:** The extracted file is identical to the original text file.
+
+## Conclusion
+
+The SHA-256 comparisons confirmed that the working copy matches the suspicious evidence image and that the extracted text file matches the original confidential text file.
+
+These results support the integrity verification of the files examined during the practical investigation.
+
+**Note:** All hash values were calculated using the SHA-256 algorithm in Kali Linux as part of a controlled forensic simulation.
