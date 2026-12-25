@@ -9,6 +9,18 @@ This section documents the digital evidence used during the practical investigat
 | E-03 | Working copy of the suspicious image | `suspicious_working.jpg` | Copied from E-02 | File copy |
 | E-04 | Extracted confidential text file | `steghide_extracted.txt` | Extracted from E-03 | Extracted using Steghide |
 
+## Acquisition Time and Tool Information
+
+The practical investigation activities were performed approximately between 6:30 PM and 10:00 PM on 25 December 2026 (Jordan Time, UTC+3). Exact timestamps for individual activities were not recorded.
+
+The following tool versions were used during the investigation:
+
+| Tool | Version | Purpose |
+|---|---|---|
+| Steghide | 0.6.0 | Embedding and extracting hidden files |
+| Stegseek | 0.6 | Detecting hidden data and attempting password recovery |
+| GNU coreutils (sha256sum) | 9.10 | Calculating SHA-256 hashes |
+
 ## SHA-256 Hash Values
 
 | Evidence ID | SHA-256 |
