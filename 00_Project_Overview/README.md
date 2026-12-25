@@ -1,6 +1,6 @@
 # Project Overview
 
-![Digital Forensics Banner](steganography-banner.png)
+![Digital Forensics Banner](steganography-banner.jpeg)
 
 ## Project Title
 **THE BETRAYAL BEHIND THE IMAGE**
