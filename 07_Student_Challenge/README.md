@@ -34,7 +34,7 @@ The following files are required to complete the challenge:
 
 ### ⬇️ Download Challenge Files
 
-- [⬇️ Download Challenge Image](./Challenge.jpeg)
+- [⬇️ Download Challenge Image](./cover.jpeg)
 - [⬇️ Download Wordlist](./wordlist.txt)
 
 ### 📂 Prepare the Challenge Folder
