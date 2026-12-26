@@ -12,6 +12,9 @@ This section documents the digital evidence used during the practical investigat
 ## Acquisition Time and Tool Information
 
 The practical investigation activities were performed on 25 December 2026, approximately between 6:30 PM and 10:00 PM (Jordan Time, UTC+3). Evidence transfer and post-transfer hash verification were performed on 26 December 2026. Exact timestamps for individual activities were not recorded.
+
+**Note:** Kali Linux screenshots show the virtual machine time zone (America/New_York, UTC-5).
+
 The following tool versions were used during the investigation:
 
 | Tool | Version | Purpose |
