@@ -83,7 +83,7 @@ ls
 You should see:
 
 ```text
-Challenge.jpeg
+cover.jpeg
 wordlist.txt
 ```
 
