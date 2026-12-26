@@ -127,7 +127,7 @@ Follow these steps to complete the challenge.
 Calculate the SHA-256 hash of the provided challenge image to document its initial integrity.
 
 ```bash
-sha256sum Challenge.jpeg
+sha256sum cover.jpeg
 ```
 
 ### Step 2: Create a Working Copy 📋
