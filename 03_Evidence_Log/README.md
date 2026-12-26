@@ -11,8 +11,7 @@ This section documents the digital evidence used during the practical investigat
 
 ## Acquisition Time and Tool Information
 
-The practical investigation activities were performed approximately between 6:30 PM and 10:00 PM on 25 December 2026 (Jordan Time, UTC+3). Exact timestamps for individual activities were not recorded.
-
+The practical investigation activities were performed on 25 December 2026, approximately between 6:30 PM and 10:00 PM (Jordan Time, UTC+3). Evidence transfer and post-transfer hash verification were performed on 26 December 2026. Exact timestamps for individual activities were not recorded.
 The following tool versions were used during the investigation:
 
 | Tool | Version | Purpose |
