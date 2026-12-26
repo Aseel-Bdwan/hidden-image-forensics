@@ -6,11 +6,19 @@
 
 **Digital Forensics | Cybersecurity Project**
 
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?logo=kalilinux&logoColor=white)
+![Steghide](https://img.shields.io/badge/Steghide-0.6.0-2ea44f)
+![Stegseek](https://img.shields.io/badge/Stegseek-0.6-orange)
+![SHA-256](https://img.shields.io/badge/Integrity-SHA--256-blueviolet)
+
+> [!TIP]
+> **Ready to investigate?** [Start the Student Challenge](07_Student_Challenge/README.md)
+
 ---
 
 ## 📌 Project Overview
 
-This project explores how confidential data can be hidden inside JPEG images using Steganography, and how digital forensic tools can detect, extract, and verify it. The practical work uses Kali Linux, Steghide, Stegseek, and SHA-256 hashing.
+This project explores how confidential data can be hidden inside JPEG images using Steganography, and how digital forensic tools can detect, extract, and verify it.
 
 ## 📖 Case Scenario
 
@@ -22,8 +30,6 @@ A technology company discovers that its competitor has obtained confidential inf
 
 Does the suspicious image contain a hidden file, and can the concealed data be extracted and examined while maintaining evidence integrity?
 
-[View Practical Investigation Steps](02_Investigation_Steps/README.md)
-
 ## 🎯 Project Objectives
 
 - Understand image steganography and its role in digital forensics.
@@ -33,24 +39,15 @@ Does the suspicious image contain a hidden file, and can the concealed data be e
 - Document evidence handling using a Chain of Custody record.
 - Analyze the extracted file and document the investigation findings.
 
-## 🛠️ Tools & Technologies Used
+## 🛠️ Tools & Technologies
 
-| Tool | Purpose |
-|---|---|
-| Steghide | Hiding and extracting files from supported image formats |
-| Stegseek | Detecting Steghide data and attempting password recovery |
-| SHA-256 | Verifying evidence integrity |
-| Kali Linux | Investigation environment |
-
-## 🧰 Tools & Downloads
-
-The following tools are provided to help students complete the Student Challenge.
-
-| Tool | Purpose | Download |
+| Tool | Purpose | Official Source |
 |---|---|---|
-| Steghide | Extracting hidden data from JPEG images | [Download Steghide](https://steghide.sourceforge.net/) |
-| Stegseek | Detecting hidden data and attempting password recovery | [Download Stegseek](https://github.com/RickdeJager/stegseek) |
-  
+| Kali Linux | Digital forensic investigation environment | [Kali Linux](https://www.kali.org/) |
+| Steghide | Hiding and extracting data in supported formats | [Steghide](https://steghide.sourceforge.net/) |
+| Stegseek | Detecting Steghide data and attempting password recovery | [Stegseek](https://github.com/RickdeJager/StegSeek) |
+| SHA-256 | Verifying evidence integrity | [NIST FIPS 180-4](https://csrc.nist.gov/pubs/fips/180-4/upd1/final) |
+
 ## ⚙️ Investigation Methodology
 
 ### Phase 1: Simulation Setup
@@ -70,9 +67,31 @@ The following tools are provided to help students complete the Student Challenge
 10. Attempt extraction with Steghide using an incorrect password, then use Stegseek with a sample password list to recover the password.
 11. Use Steghide to extract the hidden file with the recovered password, then calculate its SHA-256 hash and compare it with the original text file's hash.
 
-### Investigation Results
+[View Practical Investigation Steps](02_Investigation_Steps/README.md)
 
-Analyze the extracted file and document the investigation findings and conclusions.
+## 📊 Investigation Results
+
+| Check | Result |
+|---|---|
+| Hidden data detection | Possible hidden data detected: 169 bytes (compressed), Rijndael-128 (CBC) |
+| Incorrect password | Extraction failed |
+| Password recovery | Successful using a sample password list |
+| Evidence vs. working copy | SHA-256 match (`f14895a3…`) |
+| Original vs. extracted text | SHA-256 match (`efd54cf3…`) |
+| Post-transfer verification | All five verified files matched |
+| Alternative tool compared | OpenStego (Steghide selected for its support of JPEG-based data embedding and extraction) |
+
+[📄 Read the Final Investigation Report](08_Final_Report/README.md)
+
+### Password Recovery
+
+![Password Recovery](02_Investigation_Steps/10_Password_Recovery.png)
+
+### Hash Comparison
+
+![Hash Comparison](02_Investigation_Steps/13_Hash_Comparison.png)
+
+**Note:** This is a controlled simulation. The results demonstrate detection and extraction, and do not independently establish the identity of a real sender or recipient.
 
 ## 📁 Project Structure
 
@@ -81,29 +100,23 @@ Analyze the extracted file and document the investigation findings and conclusio
 | [00 - Project Overview](00_Project_Overview/) | General project information and case details |
 | [01 - Presentation](01_Presentation/) | Project presentation |
 | [02 - Investigation Steps](02_Investigation_Steps/) | Practical investigation procedures |
-| [03 - Evidence Log](03_Evidence_Log/) | Evidence identification & documentation |
-| [04 - Chain of Custody](04_Chain_of_Custody/) | Evidence handling & transfer records |
-| [05 - Hash Records](05_Hash_Records/) | SHA-256 hash values & verification record |
-| [06 - Evidence Files](06_Evidence_Files/) | Original, working, & extracted evidence files |
-| [07 - Student Challenge](07_Student_Challenge/) | Practical challenge for students |
-| [08 - Final Report](08_Final_Report/) | Final forensic investigation report, including findings & conclusions |
-
-## 📊 Investigation Results
-
-The investigation findings, extracted data, hash verification results, and final conclusions will be documented here after completing the practical investigation.
+| [03 - Evidence Log](03_Evidence_Log/) | Evidence identification and documentation |
+| [04 - Chain of Custody](04_Chain_of_Custody/) | Evidence handling and transfer records |
+| [05 - Hash Records](05_Hash_Records/) | SHA-256 hash values and verification records |
+| [06 - Evidence Files](06_Evidence_Files/) | Original, working, and extracted evidence files |
+| [07 - Student Challenge](07_Student_Challenge/) | Independent practical challenge for students |
+| [08 - Final Report](08_Final_Report/) | Final forensic investigation report |
 
 ## 👥 Project Team
+
 - Aseel Bdwan
 - Besan Bader
 
 ## 📚 References
 
 1. Steghide. (n.d.). *Steghide: A steganography program*. https://steghide.sourceforge.net/
-
 2. Rick de Jager. (n.d.). *Stegseek: Fast steghide cracker* [GitHub repository]. GitHub. https://github.com/RickdeJager/StegSeek
-
 3. Kali Linux. (n.d.). *Kali Linux documentation*. https://www.kali.org/docs/
-
 4. National Institute of Standards and Technology. (2015). *Secure Hash Standard (SHS)* (FIPS PUB 180-4). https://csrc.nist.gov/pubs/fips/180-4/upd1/final
 
 ---
