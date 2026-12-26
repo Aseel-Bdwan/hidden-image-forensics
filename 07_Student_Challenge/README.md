@@ -27,8 +27,8 @@ Can you uncover what is hidden in the second image?
 
 | File | Description |
 |---|---|
-| `challenge_image.jpg` | [⬇️ Download Challenge Image](./challenge.jpeg?raw=1) |
-| `wordlist.txt` | [⬇️ Download Wordlist](./wordlist.txt?raw=1) |
+| `challenge_image.jpg` | [⬇️ Download Challenge Image](./Challenge.jpeg) |
+| `wordlist.txt` | [⬇️ Download Wordlist](./wordlist.txt) |
 
 ## 🛠️ 4. Required Tools and Installation
 
