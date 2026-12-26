@@ -135,7 +135,7 @@ sha256sum cover.jpeg
 Create a separate working copy to preserve the original challenge image.
 
 ```bash
-cp Challenge.jpeg challenge_working.jpg
+cp cover.jpeg challenge_working.jpg
 ```
 
 Use the working copy for the remaining examination steps.
