@@ -1,6 +1,18 @@
 # Investigation Steps
 This folder contains the practical investigation steps, screenshots, and results.
 
+## Investigation Settings
+
+| Setting | Value |
+|---|---|
+| Environment | Kali Linux virtual machine |
+| VM time zone | America/New_York (UTC-5) |
+| Tools | Steghide 0.6.0, Stegseek 0.6 |
+| Embedding protection | Passphrase, Rijndael-128 (CBC), compression |
+| Detection option | `stegseek --seed` |
+| Password list | Sample list (`passwords.txt`) |
+| Integrity algorithm | SHA-256 |
+
 ## Phase 1: Simulation Setup
 
 ### Step 1: Tool Versions
