@@ -34,7 +34,7 @@ The following files are required to complete the challenge:
 
 ### ⬇️ Download Challenge Files
 
-- [⬇️ Download Challenge Image](./cover.jpeg)
+- [⬇️ Download Challenge Image](./Challenge.jpeg)
 - [⬇️ Download Wordlist](./wordlist.txt)
 
 ### 📂 Prepare the Challenge Folder
@@ -83,7 +83,7 @@ ls
 You should see:
 
 ```text
-cover.jpeg
+Challenge.jpeg
 wordlist.txt
 ```
 
@@ -127,7 +127,7 @@ Follow these steps to complete the challenge.
 Calculate the SHA-256 hash of the provided challenge image to document its initial integrity.
 
 ```bash
-sha256sum cover.jpeg
+sha256sum Challenge.jpeg
 ```
 
 ### Step 2: Create a Working Copy 📋
@@ -135,7 +135,7 @@ sha256sum cover.jpeg
 Create a separate working copy to preserve the original challenge image.
 
 ```bash
-cp cover.jpeg challenge_working.jpg
+cp Challenge.jpeg challenge_working.jpg
 ```
 
 Use the working copy for the remaining examination steps.
