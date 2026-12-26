@@ -25,13 +25,71 @@ Can you uncover what is hidden in the second image?
 
 ## 📁 3. Provided Files
 
+The following files are required to complete the challenge:
+
 | File | Description |
 |---|---|
 | `Challenge.jpeg` | JPEG image containing hidden data. |
 | `wordlist.txt` | List of possible passwords to use with Stegseek. |
 
+### ⬇️ Download Challenge Files
+
 - [⬇️ Download Challenge Image](./Challenge.jpeg)
 - [⬇️ Download Wordlist](./wordlist.txt)
+
+### 📂 Prepare the Challenge Folder
+
+1. Create a folder named `challenge-folder` on your Windows Desktop.
+2. Place the downloaded `Challenge.jpeg` and `wordlist.txt` files inside it.
+
+### Transfer the Folder to Kali Linux
+
+You can use either of the following methods:
+
+**Option 1: Direct File Transfer**
+
+If direct file transfer to Kali Linux works, transfer the `challenge-folder` directory to the Kali Linux Desktop.
+
+**Option 2: Using VirtualBox Shared Folders**
+
+If direct file transfer does not work, follow these steps:
+
+1. From the VirtualBox menu, select **Devices**.
+2. Select **Shared Folders**.
+3. Select **Shared Folder Settings**.
+4. Click the **📁➕ Add New Shared Folder** icon.
+5. Under **Folder Path**, click the dropdown arrow, select **Other**, and choose the `challenge-folder` directory from your Windows Desktop.
+6. Enable both options:
+   - **Auto-mount**
+   - **Make Permanent**
+7. Click **OK**, then click **OK** again.
+
+After completing these steps, the shared folder should be accessible inside Kali Linux.
+
+**Access the Shared Folder**
+
+Open the Kali Linux terminal and enter:
+
+```bash
+cd /media/sf_challenge-folder
+```
+
+Verify that the two challenge files are available:
+
+```bash
+ls
+```
+
+You should see:
+
+```text
+Challenge.jpeg
+wordlist.txt
+```
+
+**Note:** The shared folder method requires VirtualBox Guest Additions and appropriate shared-folder permissions. If the folder does not appear, check that these requirements are met.
+
+  
 
 ## 🛠️ 4. Required Tools and Installation
 
@@ -64,23 +122,7 @@ stegseek --version
 
 Follow these steps to complete the challenge.
 
-### Step 1: Prepare the Files 📂
-
-Open the Kali Linux terminal and navigate to the directory containing the downloaded challenge files.
-
-Use the following commands:
-
-```bash
-ls
-```
-
-```bash
-cd /path/to/challenge-folder
-```
-
-**Note:** Replace `/path/to/challenge-folder` with the actual path of the folder containing the challenge files.
-
-### Step 2: Calculate the Image Hash 🔐
+### Step 1: Calculate the Image Hash 🔐
 
 Calculate the SHA-256 hash of the provided challenge image to document its initial integrity.
 
@@ -88,7 +130,7 @@ Calculate the SHA-256 hash of the provided challenge image to document its initi
 sha256sum Challenge.jpeg
 ```
 
-### Step 3: Create a Working Copy 📋
+### Step 2: Create a Working Copy 📋
 
 Create a separate working copy to preserve the original challenge image.
 
@@ -98,7 +140,7 @@ cp Challenge.jpeg challenge_working.jpg
 
 Use the working copy for the remaining examination steps.
 
-### Step 4: Detect Hidden Data 🧪
+### Step 3: Detect Hidden Data 🧪
 
 Use Stegseek to examine the working copy for possible hidden Steghide data.
 
@@ -108,7 +150,7 @@ stegseek --seed challenge_working.jpg
 
 Record the information displayed by the tool.
 
-### Step 5: Recover the Password 🔑
+### Step 4: Recover the Password 🔑
 
 Use the provided wordlist to attempt password recovery.
 
@@ -120,7 +162,7 @@ If successful, Stegseek will display the recovered password and automatically ex
 
 `challenge_working.jpg.out`
 
-### Step 6: Extract the Hidden Message 📤
+### Step 5: Extract the Hidden Message 📤
 
 Use Steghide to independently extract the hidden file from the working copy.
 
@@ -134,7 +176,7 @@ The extracted file will be saved using its original filename:
 
 `secret.txt`
 
-### Step 7: Read the Extracted Message 📩
+### Step 6: Read the Extracted Message 📩
 
 Display the contents of the extracted text file.
 
@@ -144,7 +186,7 @@ cat secret.txt
 
 If the extracted file has a different name or location, use its actual filename and path.
 
-### Step 8: Verify the Message Integrity #️⃣
+### Step 7: Verify the Message Integrity #️⃣
 
 Calculate the SHA-256 hash of the extracted message.
 
