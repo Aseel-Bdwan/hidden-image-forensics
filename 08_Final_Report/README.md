@@ -202,6 +202,8 @@ A working copy was used during the forensic examination to preserve the suspicio
 
 All practical activities were performed as part of a controlled forensic simulation.
 
+After transferring the evidence files from Kali Linux to Windows, SHA-256 hashes were recalculated using PowerShell. The results matched the original hash values recorded in Kali Linux for the five verified files, confirming that their integrity was maintained during transfer.
+
 ## 10\. Discussion
 
 The practical results demonstrate that confidential information can be hidden inside JPEG images using Steghide.
