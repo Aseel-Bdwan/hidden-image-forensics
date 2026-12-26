@@ -34,4 +34,14 @@ The following tool versions were used during the investigation:
 - E-02 and E-03 have identical SHA-256 values, confirming that the working copy matches the suspicious evidence image.
 - E-04 has the same SHA-256 value as the original confidential text file before embedding, confirming that the extracted file is identical to the original.
 
+## Supporting Screenshots
+
+| Evidence ID | Screenshot |
+|---|---|
+| E-01 | [Original files](../02_Investigation_Steps/03_Original_Files.png) |
+| E-02 | [Embedding](../02_Investigation_Steps/05_Steghide_Embed.png), [Evidence hash](../02_Investigation_Steps/06_Evidence_Hash.png) |
+| E-03 | [Working copy hash](../02_Investigation_Steps/07_Working_Copy_Hash.png) |
+| E-04 | [Extraction](../02_Investigation_Steps/11_Steghide_Extract.png), [Hash comparison](../02_Investigation_Steps/13_Hash_Comparison.png) |
+| Tools | [Tool versions](../02_Investigation_Steps/01_Tool_Versions.png) |
+
 **Note:** All evidence files were prepared as part of a controlled forensic simulation using fictional data. They do not represent evidence collected from an actual suspect's device.
