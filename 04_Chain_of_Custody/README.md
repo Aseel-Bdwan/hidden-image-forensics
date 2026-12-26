@@ -30,6 +30,8 @@ This section documents the handling of digital evidence throughout the practical
 
 **Note:** COC-01 to COC-08 were performed on 25 December 2026, approximately between 6:30 PM and 10:00 PM (Jordan Time, UTC+3). COC-09 and COC-10 were performed on 26 December 2026. Exact timestamps for individual activities were not recorded.
 
+**Note:** Kali Linux screenshots show the virtual machine time zone (America/New_York, UTC-5).
+
 ## Post-Transfer Integrity Verification
 
 After the transfer from Kali Linux to Windows, SHA-256 hashes were recalculated using PowerShell. The values matched the original Kali Linux records, confirming that the files remained unchanged during transfer.
