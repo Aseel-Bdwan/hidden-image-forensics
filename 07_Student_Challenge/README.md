@@ -1,6 +1,6 @@
 # 🕵🏻‍♀️ Student Challenge: The Hidden Message
 
-## 	📖 1. Challenge Scenario
+## 📖 1. Challenge Scenario
 
 During the investigation of the case *The Betrayal Behind the Image*, the Digital Forensics Team received several suspicious JPEG images from the Internal Investigation Team for forensic examination.
 
@@ -27,8 +27,11 @@ Can you uncover what is hidden in the second image?
 
 | File | Description |
 |---|---|
-| `challenge_image.jpg` | [⬇️ Download Challenge Image](./Challenge.jpeg) |
-| `wordlist.txt` | [⬇️ Download Wordlist](./wordlist.txt) |
+| `Challenge.jpeg` | JPEG image containing hidden data. |
+| `wordlist.txt` | List of possible passwords to use with Stegseek. |
+
+- [⬇️ Download Challenge Image](./Challenge.jpeg)
+- [⬇️ Download Wordlist](./wordlist.txt)
 
 ## 🛠️ 4. Required Tools and Installation
 
@@ -61,9 +64,9 @@ stegseek --version
 
 Follow these steps to complete the challenge.
 
-### 📂 Step 1: Prepare the Files
+### Step 1: Prepare the Files 📂
 
-Open the Kali Linux terminal and navigate to the directory containing the challenge files.
+Open the Kali Linux terminal and navigate to the directory containing the downloaded challenge files.
 
 Use the following commands:
 
@@ -75,25 +78,27 @@ ls
 cd /path/to/challenge-folder
 ```
 
-### 🔐 Step 2: Calculate the Image Hash
+**Note:** Replace `/path/to/challenge-folder` with the actual path of the folder containing the challenge files.
+
+### Step 2: Calculate the Image Hash 🔐
 
 Calculate the SHA-256 hash of the provided challenge image to document its initial integrity.
 
 ```bash
-sha256sum challenge_image.jpg
+sha256sum Challenge.jpeg
 ```
 
-### 📋 Step 3: Create a Working Copy
+### Step 3: Create a Working Copy 📋
 
 Create a separate working copy to preserve the original challenge image.
 
 ```bash
-cp challenge_image.jpg challenge_working.jpg
+cp Challenge.jpeg challenge_working.jpg
 ```
 
 Use the working copy for the remaining examination steps.
 
-### 🧪 Step 4: Detect Hidden Data
+### Step 4: Detect Hidden Data 🧪
 
 Use Stegseek to examine the working copy for possible hidden Steghide data.
 
@@ -103,7 +108,7 @@ stegseek --seed challenge_working.jpg
 
 Record the information displayed by the tool.
 
-### 🔑 Step 5: Recover the Password
+### Step 5: Recover the Password 🔑
 
 Use the provided wordlist to attempt password recovery.
 
@@ -111,11 +116,13 @@ Use the provided wordlist to attempt password recovery.
 stegseek challenge_working.jpg wordlist.txt
 ```
 
-If successful, Stegseek will display the recovered password and extract the hidden file automatically.
+If successful, Stegseek will display the recovered password and automatically extract the hidden file to an output file named:
 
-### 📤 Step 6: Extract the Hidden Message
+`challenge_working.jpg.out`
 
-Use Steghide to extract the hidden file from the working copy.
+### Step 6: Extract the Hidden Message 📤
+
+Use Steghide to independently extract the hidden file from the working copy.
 
 ```bash
 steghide extract -sf challenge_working.jpg
@@ -123,7 +130,11 @@ steghide extract -sf challenge_working.jpg
 
 Enter the recovered password when prompted.
 
-### 📩 Step 7: Read the Extracted Message
+The extracted file will be saved using its original filename:
+
+`secret.txt`
+
+### Step 7: Read the Extracted Message 📩
 
 Display the contents of the extracted text file.
 
@@ -133,7 +144,7 @@ cat secret.txt
 
 If the extracted file has a different name or location, use its actual filename and path.
 
-### #️⃣ Step 8: Verify the Message Integrity
+### Step 8: Verify the Message Integrity #️⃣
 
 Calculate the SHA-256 hash of the extracted message.
 
@@ -145,7 +156,9 @@ Compare the calculated hash with the reference value below.
 
 **Reference SHA-256:**
 
-`ce52bfcd485f75412bce327e98cc3530181530dd1d6683c0b56bbab60b43214c`
+```text
+ce52bfcd485f75412bce327e98cc3530181530dd1d6683c0b56bbab60b43214c
+```
 
 **Expected Result:** The calculated hash should match the reference hash, confirming that the extracted message is identical to the original message.
 
@@ -170,10 +183,10 @@ To successfully complete the challenge, you must:
 
 1. Identify possible hidden data in the JPEG image.
 2. Recover the correct password using the provided wordlist.
-3. Extract the hidden text file.
+3. Extract the hidden text file using Steghide.
 4. Display the concealed message.
 5. Verify that the extracted message matches the reference SHA-256 hash.
 
-**Good luck, Investigator!**
+**Good luck, Investigator!** 🕵🏻‍♀️
 
 
