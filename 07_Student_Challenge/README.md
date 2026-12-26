@@ -27,8 +27,8 @@ Can you uncover what is hidden in the second image?
 
 | File | Description |
 |---|---|
-| `challenge_image.jpg` | JPEG image containing hidden data. |
-| `wordlist.txt` | List of possible passwords to use with Stegseek. |
+| `challenge_image.jpg` | [⬇️ Download Challenge Image](./challenge_image.jpg?raw=1) |
+| `wordlist.txt` | [⬇️ Download Wordlist](./wordlist.txt?raw=1) |
 
 ## 🛠️ 4. Required Tools and Installation
 
