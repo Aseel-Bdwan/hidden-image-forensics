@@ -6,6 +6,8 @@ This section documents the handling of digital evidence throughout the practical
 
 All activities were performed as part of a controlled forensic simulation.
 
+**Scope Note:** The internal investigation team was responsible for reviewing email records and access logs and identifying suspicious activity. The Digital Forensics Team received the suspicious JPEG image to determine whether it contained hidden data and, if present, to extract and examine it. Reviewing email records and access logs was outside the scope of the digital forensic examination.
+
 ## Chain of Custody Record
 
 | Record ID | Evidence ID | Date | Activity | Responsible Party | Purpose |
@@ -29,7 +31,7 @@ All activities were performed as part of a controlled forensic simulation.
 - SHA-256 hashes were calculated to verify file integrity.
 - The extracted file was compared with the original text file using SHA-256.
 
-**Note:** All activities were performed on 25 December 2026, approximately between 6:30 PM and 10:00 PM (Jordan Time, UTC+3). Exact timestamps for individual activities were not recorded during this simulation.
+**Note:** COC-01 to COC-08 were performed on 25 December 2026, approximately between 6:30 PM and 10:00 PM (Jordan Time, UTC+3). COC-09 and COC-10 were performed on 26 December 2026. Exact timestamps for individual activities were not recorded.
 
 **Note:** This record represents a controlled forensic simulation and does not describe an actual evidence transfer from a real company or suspect's device.
 
