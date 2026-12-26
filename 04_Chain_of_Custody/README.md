@@ -2,11 +2,7 @@
 
 ## Overview
 
-This section documents the handling of digital evidence throughout the practical investigation. It records the sequence of evidence preparation, receipt, preservation, examination, and extraction.
-
-All activities were performed as part of a controlled forensic simulation.
-
-**Scope Note:** The internal investigation team was responsible for reviewing email records and access logs and identifying suspicious activity. The Digital Forensics Team received the suspicious JPEG image to determine whether it contained hidden data and, if present, to extract and examine it. Reviewing email records and access logs was outside the scope of the digital forensic examination.
+This section documents the handling of digital evidence throughout the practical investigation, including preparation, receipt, preservation, examination, extraction, and transfer. All activities were performed as part of a controlled forensic simulation.
 
 ## Chain of Custody Record
 
@@ -20,8 +16,9 @@ All activities were performed as part of a controlled forensic simulation.
 | COC-06 | E-03 | 25 December 2026 | Examined the working copy using Stegseek and Steghide | Aseel | Detect and extract hidden data |
 | COC-07 | E-04 | 25 December 2026 | Extracted and examined the hidden text file | Aseel | Recover and inspect the concealed information |
 | COC-08 | E-04 | 25 December 2026 | Calculated and compared the SHA-256 hash | Aseel | Verify the integrity of the extracted file |
-| COC-09 | E-01, E-02, E-03, E-04 | 26 December 2026 | Transferred the evidence files from Kali Linux to Windows | Aseel | Prepare the files for documentation and submission |
-| COC-10 | E-01, E-02, E-03, E-04 | 26 December 2026 | Recalculated SHA-256 hashes using PowerShell and compared them with the original Kali Linux values | Aseel | Verify file integrity after transfer |
+| COC-09 | E-01 to E-04, confidential.txt | 26 December 2026 | Transferred the files from Kali Linux to Windows | Aseel | Prepare the files for documentation and submission |
+| COC-10 | E-01 to E-04, confidential.txt | 26 December 2026 | Recalculated SHA-256 hashes using PowerShell and compared them with the Kali Linux values | Aseel | Verify file integrity after transfer |
+| COC-11 | E-01 to E-04, confidential.txt | 26 December 2026 | Uploaded copies of the files to the GitHub repository | Aseel | Project submission |
 
 ## Evidence Handling Notes
 
@@ -33,12 +30,12 @@ All activities were performed as part of a controlled forensic simulation.
 
 **Note:** COC-01 to COC-08 were performed on 25 December 2026, approximately between 6:30 PM and 10:00 PM (Jordan Time, UTC+3). COC-09 and COC-10 were performed on 26 December 2026. Exact timestamps for individual activities were not recorded.
 
-**Note:** This record represents a controlled forensic simulation and does not describe an actual evidence transfer from a real company or suspect's device.
-
 ## Post-Transfer Integrity Verification
 
-After transferring the evidence files from Kali Linux to Windows, SHA-256 hashes were recalculated using PowerShell.
+After the transfer from Kali Linux to Windows, SHA-256 hashes were recalculated using PowerShell. The values matched the original Kali Linux records, confirming that the files remained unchanged during transfer.
 
-The hash values matched the original values recorded in Kali Linux, confirming that the verified files remained unchanged during transfer.
+![Post-Transfer Hash Verification](09_Post_Transfer_Hash_Verification.png)
+
+**Note:** This record represents a controlled forensic simulation and does not describe an actual evidence transfer from a real company or suspect's device.
 
 ![Post-Transfer Hash Verification](09_Post_Transfer_Hash_Verification.png)
