@@ -81,8 +81,6 @@ Does the suspicious image contain a hidden file, and can the concealed data be e
 | Post-transfer verification | All five verified files matched |
 | Alternative tool compared | OpenStego (Steghide selected for its support of JPEG-based data embedding and extraction) |
 
-[📄 Read the Final Investigation Report](08_Final_Report/README.md)
-
 ### Password Recovery
 
 ![Password Recovery](02_Investigation_Steps/10_Password_Recovery.png)
@@ -92,6 +90,8 @@ Does the suspicious image contain a hidden file, and can the concealed data be e
 ![Hash Comparison](02_Investigation_Steps/13_Hash_Comparison.png)
 
 **Note:** This is a controlled simulation. The results demonstrate detection and extraction, and do not independently establish the identity of a real sender or recipient.
+
+[📄 Read the Final Investigation Report](08_Final_Report/README.md)
 
 ## 📁 Project Structure
 
