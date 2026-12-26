@@ -44,6 +44,12 @@ The hashes of the following files matched their original values recorded in Kali
 
 A screenshot of the PowerShell hash results is included as supporting documentation.
 
+## Pre-Transfer and Post-Transfer Verification
+
+The values in the table above were recorded in Kali Linux before transfer ([Kali hash record](hash_records.txt)). After the files were transferred to Windows on 26 December 2026, SHA-256 hashes were recalculated using PowerShell. All five values matched the Kali Linux records.
+
+![Post-Transfer Hash Verification](../04_Chain_of_Custody/09_Post_Transfer_Hash_Verification.png)
+
 ## Conclusion
 
 The SHA-256 comparisons confirmed that the working copy matches the suspicious evidence image and that the extracted text file matches the original confidential text file.
