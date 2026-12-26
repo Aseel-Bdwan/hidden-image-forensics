@@ -6,10 +6,8 @@
 
 *Digital Forensic Investigation of Hidden Data in Images*
 
-**Team Members:**
-
-- Aseel-bdwan
-- Besan-bader
+**Team Members:** Aseel Bdwan (202310320), Besan Bader (202310617)
+**Instructor:** Dr. Layla Al-bdour
 
 ---
 
@@ -55,6 +53,8 @@ The suspicious images and the internal investigation summary are referred to the
 
 Does the suspicious image contain a hidden file, and can the concealed data be extracted and examined while maintaining evidence integrity?
 
+**Scope:** The examination covers the supplied JPEG image, hidden-data extraction, and integrity verification. Email records, access logs, and employee devices are outside this scope.
+
 ## 5\. Project Objectives
 
 The main objectives of this project are:
@@ -70,12 +70,12 @@ The main objectives of this project are:
 
 The practical investigation was performed using the following tools:
 
-| Tool | Purpose |
-| --- | --- |
-| Kali Linux | Digital forensic investigation environment |
-| Steghide | Hiding and extracting files inside JPEG images |
-| Stegseek | Detecting Steghide-embedded data and attempting password recovery |
-| SHA-256 | Verifying file integrity |
+| Tool | Version | Purpose |
+|---|---|---|
+| Kali Linux | Virtual machine | Investigation environment |
+| Steghide | 0.6.0 | Hiding and extracting files |
+| Stegseek | 0.6 | Detecting hidden data and recovering the password |
+| sha256sum (GNU coreutils) | 9.10 | Verifying file integrity |
 
 ## 7\. Investigation Methodology
 
@@ -188,6 +188,15 @@ The SHA-256 values of `confidential.txt` and `steghide_extracted.txt` were ident
 This confirms that the extracted text file is identical to the original confidential text file.
 
 ## 9\. Evidence Handling and Documentation
+
+| Evidence ID | File | Related Finding |
+|---|---|---|
+| E-01 | landscape.jpg | Original image before embedding |
+| E-02 | suspicious.jpg | Contains the hidden data |
+| E-03 | suspicious_working.jpg | Matches E-02; used for examination |
+| E-04 | steghide_extracted.txt | Matches the original text file |
+
+Full records: [Evidence Log](../03_Evidence_Log/README.md), [Chain of Custody](../04_Chain_of_Custody/README.md), [Hash Records](../05_Hash_Records/README.md)
 
 Evidence handling was documented throughout the practical investigation.
 
