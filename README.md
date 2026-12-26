@@ -11,9 +11,6 @@
 ![Stegseek](https://img.shields.io/badge/Stegseek-0.6-orange)
 ![SHA-256](https://img.shields.io/badge/Integrity-SHA--256-blueviolet)
 
-> [!TIP]
-> **Ready to investigate?** [Start the Student Challenge](07_Student_Challenge/README.md)
-
 ---
 
 ## 📌 Project Overview
@@ -118,6 +115,13 @@ Does the suspicious image contain a hidden file, and can the concealed data be e
 2. Rick de Jager. (n.d.). *Stegseek: Fast steghide cracker* [GitHub repository]. GitHub. https://github.com/RickdeJager/StegSeek
 3. Kali Linux. (n.d.). *Kali Linux documentation*. https://www.kali.org/docs/
 4. National Institute of Standards and Technology. (2015). *Secure Hash Standard (SHS)* (FIPS PUB 180-4). https://csrc.nist.gov/pubs/fips/180-4/upd1/final
+---
+
+## 🏆 Student Challenge
+
+Think you can uncover the hidden message? Put your forensic skills to the test!
+
+🔎 **[Start the Challenge](07_Student_Challenge/README.md)**
 
 ---
 
