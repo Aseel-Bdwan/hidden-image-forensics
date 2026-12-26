@@ -1,4 +1,4 @@
-# Student Challenge: The Hidden Message
+# 🕵🏻‍♀️ Student Challenge: The Hidden Message
 
 ## 1. Challenge Scenario
 
