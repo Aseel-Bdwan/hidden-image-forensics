@@ -37,5 +37,3 @@ After the transfer from Kali Linux to Windows, SHA-256 hashes were recalculated 
 ![Post-Transfer Hash Verification](09_Post_Transfer_Hash_Verification.png)
 
 **Note:** This record represents a controlled forensic simulation and does not describe an actual evidence transfer from a real company or suspect's device.
-
-![Post-Transfer Hash Verification](09_Post_Transfer_Hash_Verification.png)
